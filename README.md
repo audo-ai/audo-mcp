@@ -1,6 +1,8 @@
 # Audo AI MCP server and agent plugin
 
 [![Audo MCP connector](https://glama.ai/mcp/connectors/ai.audo/audo/badges/score.svg)](https://glama.ai/mcp/connectors/ai.audo/audo)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-audo-ai-audo-mcp-0207e44b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-audo-ai-audo-mcp-0207e44b)
+
 
 Audo AI: pro sound without the studio. 51 audio and video tools for you and your AI assistant — remove noise and echo, enhance voices, transcribe in 65 languages, split stems, dub video, clone voices, redact profanity and faces, burn captions, reframe video, and more.
 
